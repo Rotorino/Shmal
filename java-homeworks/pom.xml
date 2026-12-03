@@ -1,0 +1,7 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion><groupId>ru.rotorino.shmal</groupId><artifactId>java-homeworks</artifactId><version>1.0-SNAPSHOT</version><packaging>pom</packaging>
+  <properties><maven.compiler.release>17</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding></properties>
+  <modules><module>hw-22-age-calculator</module><module>hw-23-multiplication-table</module><module>hw-26-bank-account</module><module>hw-28-anonymous-comparator</module><module>hw-30-functional-interfaces</module><module>hw-31-space-compressor</module><module>hw-33-countries-capitals</module><module>hw-35-long-tasks</module><module>hw-37-delivery-aggregator</module><module>hw-41-udp-telemetry</module><module>hw-43-password-validator</module></modules>
+  <dependencies><dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>5.11.4</version><scope>test</scope></dependency></dependencies>
+  <build><pluginManagement><plugins><plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.13.0</version></plugin><plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-surefire-plugin</artifactId><version>3.5.2</version></plugin></plugins></pluginManagement></build>
+</project>
